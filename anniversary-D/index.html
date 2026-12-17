@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feliz Aniversário, Eduarda! 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Camada onde balões e corações sobem -->
+  <div id="sky" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero">
+      <!-- Gatinho em SVG -->
+      <svg class="cat" viewBox="0 0 200 190" role="img" aria-label="Gatinho fofo de chapéu de festa">
+        <g class="tail"><path d="M150 160 C195 150 200 105 175 100" fill="none" stroke="#f2a65a" stroke-width="16" stroke-linecap="round"/></g>
+        <ellipse cx="100" cy="150" rx="55" ry="38" fill="#f2a65a"/>
+        <ellipse cx="100" cy="158" rx="30" ry="26" fill="#ffe9cf"/>
+        <path d="M45 80 L50 28 L85 55 Z" fill="#f2a65a"/>
+        <path d="M155 80 L150 28 L115 55 Z" fill="#f2a65a"/>
+        <path d="M54 66 L56 40 L74 55 Z" fill="#ffb4c2"/>
+        <path d="M146 66 L144 40 L126 55 Z" fill="#ffb4c2"/>
+        <circle cx="100" cy="90" r="56" fill="#f2a65a"/>
+        <path d="M88 38 Q100 48 112 38 M100 36 L100 50" stroke="#d98a3d" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <g class="eyes">
+          <ellipse cx="78" cy="88" rx="7" ry="9" fill="#3b2a4a"/>
+          <ellipse cx="122" cy="88" rx="7" ry="9" fill="#3b2a4a"/>
+          <circle cx="80" cy="84" r="2.5" fill="#fff"/><circle cx="124" cy="84" r="2.5" fill="#fff"/>
+        </g>
+        <ellipse cx="62" cy="104" rx="9" ry="6" fill="#ff9fb3" opacity=".7"/>
+        <ellipse cx="138" cy="104" rx="9" ry="6" fill="#ff9fb3" opacity=".7"/>
+        <path d="M94 102 L106 102 L100 110 Z" fill="#e8667f"/>
+        <path d="M100 110 Q92 120 85 113 M100 110 Q108 120 115 113" stroke="#3b2a4a" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M40 100 L68 104 M40 112 L68 110 M160 100 L132 104 M160 112 L132 110" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+        <!-- chapéu de festa -->
+        <path d="M100 -2 L76 44 L124 44 Z" fill="#b48cf2" transform="translate(0 6)"/>
+        <circle cx="100" cy="4" r="7" fill="#ff7aa2"/>
+        <path d="M84 30 L116 30" stroke="#fff" stroke-width="4" stroke-dasharray="3 6" transform="translate(0 6)"/>
+      </svg>
+
+      <h1>Feliz aniversário,<br><span class="nome">Duda!</span></h1>
+      <p class="sub">Hoje o dia é todo seu. Que venham muitas coisas boas em sua vida. 🐾</p>
+      <button id="festa" type="button">Subir balões 🎈</button>
+    </section>
+
+    <section class="bolo">
+      <h2>Faça um pedido</h2>
+      <div class="cake" id="cake">
+        <div class="velas">
+          <i class="vela"><b class="chama"></b></i>
+          <i class="vela"><b class="chama"></b></i>
+          <i class="vela"><b class="chama"></b></i>
+        </div>
+        <div class="camada c1"></div>
+        <div class="camada c2"></div>
+        <div class="prato"></div>
+      </div>
+      <button id="soprar" type="button">Soprar as velas</button>
+      <p id="msgBolo" class="caveat" aria-live="polite">Feche os olhos, pense num desejo e clique.</p>
+    </section>
+
+  
+
+    <section class="bichos">
+      <h2>Seus amiguinhos vieram te dar parabéns</h2>
+      <div class="fila" id="bichos">
+        <button type="button" data-som="Miau! 😻" data-img="imagens/gato1.jpg">🐱</button>
+        <button type="button" data-som="Au au! 🐶" data-img="imagens/dog1.png">🐶</button>
+        <button type="button" data-som="Prrr... 🐈" data-img="imagens/gato2.jpg">🐈</button>
+        <button type="button" data-som="Uh uh ah ah! 🐒" data-img="imagens/monkF.png">🐒</button>
+      </div>
+      <p id="somBicho" class="caveat" aria-live="polite">Faça carinho em um deles.</p>
+    </section>
+
+    <footer>
+      <p class="caveat">Com muito carinho 💜</p>
+    </footer>
+  </main>
+
+  <!-- Janela que mostra a foto do bichinho -->
+  <div id="foto" class="foto" hidden>
+    <figure>
+      <button type="button" class="fechar" aria-label="Fechar">✕</button>
+      <img id="fotoImg" alt="">
+      <figcaption id="fotoLegenda" class="caveat"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
